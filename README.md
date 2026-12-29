@@ -45,6 +45,7 @@ VISUALIZATIONS:
 
 
 REPOSITORY STRUCTURE:
+'''
 nba-clutch/
 ├── code/
 │   ├── eda.py                 # Event processing and player-level aggregation
@@ -53,3 +54,4 @@ nba-clutch/
 ├── data/                     # Play-by-play CSV files
 ├── figures/                  # Generated histograms
 └── output/                   # Player-level results
+'''
