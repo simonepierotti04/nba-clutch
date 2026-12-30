@@ -50,7 +50,7 @@ nba-clutch/
 └── output/                 # Player-level results
 ```
 
-## How to Run
+## How to Run:
 
 1. Install dependencies: `pip install pandas numpy scipy matplotlib`
 2. Run the scripts in order:
