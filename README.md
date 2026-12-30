@@ -8,17 +8,17 @@ A clutch moment is officially defined by NBA as the final five minutes of the 4t
 Data used in this project consists of historical play-by-play events sourced from Kaggle.
 
 ## Methodology:
-* Load the raw play-by-play dataset
-* Clean data and flag clutch events
+- Load the raw play-by-play dataset
+- Clean data and flag clutch events
 - Extract made and missed field-goal attempts and classify shots as two-pointers or three-pointers
 - Calculate player-level field-goal percentages and shot-type attempt rates in clutch and non-clutch situations
 - Retain players observed in both situations with at least 25 clutch field-goal attempts
-- Perform paired t-tests and estimate 95% confidence intervals for mean within-player differences. Observations missing the relevant metrics are excluded from each   comparison
+- Perform paired t-tests and estimate 95% confidence intervals for mean within-player differences      (excluding observations missing the relevant metric for each comparison).
 
 ## Results:
 
-From more than 13.59 million events in the dataset, the extracted number of players with at least 25 clutch field goal attempts is 1,031.
-The following table summarizes the results obtained about the drop of performance:
+Across more than **13.59 million events** in the dataset, filtering to players with at least **25 clutch field-goal attempts** yields **1,031 qualified players**.
+The following table summarizes the observed drop in shooting efficiency:
 
 | Shot Type | Mean Shift (Clutch − Non-Clutch) | 95% Confidence Interval | Median Shift | Players Who Dropped |
 | :--- | :---: | :---: | :---: | :---: |
@@ -49,3 +49,13 @@ nba-clutch/
 ├── figures/                # Generated histograms
 └── output/                 # Player-level results
 ```
+
+## How to Run
+
+1. Install dependencies: `pip install pandas numpy scipy matplotlib`
+2. Run the scripts in order:
+   ```bash
+   python code/eda.py
+   python code/stats_analysis.py
+   python code/visualizations.py
+   ```
