@@ -1,14 +1,15 @@
 # NBA-CLUTCH PERFORMANCE ANALYSIS
 
-Do NBA players experience a drop in performance in field goal shooting during clutch moments?
-This Data Science group project carried out at Case Western Reserve University aims to answer this question
-(this fork contains updated documentation and presentation assets for portfolio purposes).
-A clutch moment is officially defined by NBA as the final five minutes of the game, when the score difference between the two teams is five points or fewer.
-Data used in this project are play-by-play events from Kaggle.
+Do NBA players experience a drop in performance in field goal shooting performance during clutch moments?
+This Data Science group project carried out at **Case Western Reserve University** aims to answer this question.
+(This fork contains updated documentation and presentation assets for portfolio purposes).
+
+A clutch moment is officially defined by NBA as the final five minutes of the 4th quarter or overtime, when the score difference between the two teams is five points or fewer.
+Data used in this project consists of historical play-by-play events sourced from Kaggle.
 
 ## Methodology:
-- Load dataset
-- Clean data and flag clutch events
+* Load the raw play-by-play dataset
+* Clean data and flag clutch events
 - Extract made and missed field-goal attempts and classify shots as two-pointers or three-pointers
 - Calculate player-level field-goal percentages and shot-type attempt rates in clutch and non-clutch situations
 - Retain players observed in both situations with at least 25 clutch field-goal attempts
