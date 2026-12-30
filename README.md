@@ -1,7 +1,7 @@
-# NBA-CLUTCH PERFORMANCE ANALYSIS
+# NBA CLUTCH PERFORMANCE ANALYSIS
 
 Do NBA players experience a drop in field goal shooting performance during clutch moments?
-This Data Science group project carried out at **Case Western Reserve University** aims to answer this question.
+This Data Science group project conducted at **Case Western Reserve University** aims to answer this question.
 (This fork contains updated documentation and presentation assets for portfolio purposes).
 
 A clutch moment is officially defined by NBA as the final five minutes of the 4th quarter or overtime, when the score difference between the two teams is five points or fewer.
@@ -20,7 +20,7 @@ Data used in this project consists of historical play-by-play events sourced fro
 Across more than **13.59 million events** in the dataset, filtering to players with at least **25 clutch field-goal attempts** yields **1,031 qualified players**.
 The following table summarizes the observed drop in shooting efficiency:
 
-| Shot Type | Mean Shift (Clutch − Non-Clutch) | 95% Confidence Interval | Median Shift | Players Who Dropped |
+| Shot Type | Mean Shift (Clutch − Non-Clutch) | 95% Confidence Interval | Median Shift | Players with Lower Accuracy |
 | :--- | :---: | :---: | :---: | :---: |
 | **Overall FG%** | **−3.60 pp** | [−3.97, −3.23] | −3.91 pp | 783 / 1,031 (75.9%) |
 | **2-Point FG%** | **−2.84 pp** | [−3.31, −2.36] | −2.96 pp | 702 / 1,031 (68.1%) |
