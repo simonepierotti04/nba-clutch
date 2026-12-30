@@ -52,7 +52,7 @@ nba-clutch/
 
 ## How to Run:
 
-1. Install dependencies: `pip install pandas numpy scipy matplotlib`
+1. Install dependencies: `pip install -r requirements.txt`
 2. Run the scripts in order:
    ```bash
    python code/eda.py
