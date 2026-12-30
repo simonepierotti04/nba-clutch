@@ -45,13 +45,14 @@ VISUALIZATIONS:
 
 
 REPOSITORY STRUCTURE:
-'''text
+
+```text
 nba-clutch/
 ├── code/
-│   ├── eda.py                 # Event processing and player-level aggregation
-│   ├── stats_analysis.py      # Paired hypothesis tests and confidence intervals
-│   └── visualizations.py      # Distribution plots
-├── data/                     # Play-by-play CSV files
-├── figures/                  # Generated histograms
-└── output/                   # Player-level results
-'''
+│   ├── eda.py              # Event processing and player-level aggregation
+│   ├── stats_analysis.py   # Paired hypothesis tests and confidence intervals
+│   └── visualizations.py   # Distribution plots
+├── data/                   # Play-by-play CSV files
+├── figures/                # Generated histograms
+└── output/                 # Player-level results
+```
